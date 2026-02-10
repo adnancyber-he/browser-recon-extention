@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Bug Bounty Recon</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Bug Bounty Recon</h1>
+            <div class="status-indicator" id="status-indicator"></div>
+        </header>
+
+        <div class="target-section">
+            <label>Target Domain:</label>
+            <div class="target-domain" id="target-domain">Detecting...</div>
+        </div>
+
+        <div class="scope-confirmation">
+            <input type="checkbox" id="scope-confirm">
+            <label for="scope-confirm">I confirm this target is <strong>IN SCOPE</strong></label>
+        </div>
+
+        <div class="actions">
+            <button id="start-recon" disabled>Start Recon</button>
+            <button id="donate-btn" class="secondary donate">Donate (Copy Wallet)</button>
+            <button id="show-disclaimer" class="secondary">Legal / Disclaimer</button>
+        </div>
+
+        <div id="disclaimer-modal" class="modal hidden">
+            <div class="modal-content">
+                <h2>Legal & Ethical Disclaimer</h2>
+                <p>This tool is designed for <strong>passive reconnaissance only</strong>.</p>
+                <ul>
+                    <li>Use only on targets you have explicit permission to test.</li>
+                    <li>Do not perform any active scanning or exploitation.</li>
+                    <li>Do not brute force or use invasive techniques.</li>
+                    <li>Respect all laws and bug bounty program rules.</li>
+                </ul>
+                <button id="close-disclaimer">I Understand</button>
+            </div>
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+
+</html>

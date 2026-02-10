@@ -1,0 +1,35 @@
+{
+    "manifest_version": 3,
+    "name": "Bug Bounty Recon",
+    "version": "1.0",
+    "description": "Passive reconnaissance tool for bug bounty hunters.",
+    "permissions": [
+        "activeTab",
+        "scripting",
+        "storage"
+    ],
+    "host_permissions": [
+        "<all_urls>"
+    ],
+    "action": {
+        "default_popup": "popup/popup.html",
+        "default_title": "Bug Bounty Recon",
+        "default_icon": {
+            "128": "icons/icon.svg"
+        }
+    },
+    "icons": {
+        "128": "icons/icon.svg"
+    },
+    "background": {
+        "scripts": [
+            "background.js"
+        ]
+    },
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "bugbounty-recon@example.com",
+            "strict_min_version": "109.0"
+        }
+    }
+}
